@@ -20,4 +20,12 @@ print(type(lenguajes))
 print(type(libros))
 
 print(pelicula[0])
-cordenadas[0] = 10.2
+#cordenadas[0] = 10.2
+#py", line 23, in <module>
+#    cordenadas[0] = 10.2
+#    ~~~~~~~~~~^^^
+#TypeError: 'tuple' object does not support item assignment
+print(lenguajes)
+#Observo que los duplicados no se imprimine
+print (lenguajes[0])
+
